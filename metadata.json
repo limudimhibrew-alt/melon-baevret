@@ -1,0 +1,8 @@
+{
+  "name": "Remix המילון הדיגיטלי לעברית | מילון אוצר המילים",
+  "description": "מערכת מקצועית לאיחוד, ניקוי, מיון וחיפוש של מאגרי אוצר מילים בעברית לחטיבות הביניים ולחטיבות העליונות",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
